@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37328.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IA PARA EL FUTURO", "IA PARA EL FUTURO\IA PARA EL FUTURO.csproj", "{D1975ED4-5F95-4E80-9124-DB44FFB723DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1975ED4-5F95-4E80-9124-DB44FFB723DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1975ED4-5F95-4E80-9124-DB44FFB723DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1975ED4-5F95-4E80-9124-DB44FFB723DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1975ED4-5F95-4E80-9124-DB44FFB723DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28F6D32C-1F0F-4D22-BB4E-59188CA8AF43}
+	EndGlobalSection
+EndGlobal
